@@ -179,6 +179,8 @@ function build() {
       ? fs.readFileSync(path.join(SRC, 'templates', 'guides.html'), 'utf8') : null,
     guide: fs.existsSync(path.join(SRC, 'templates', 'guide.html'))
       ? fs.readFileSync(path.join(SRC, 'templates', 'guide.html'), 'utf8') : null,
+    packagingGuide: fs.existsSync(path.join(SRC, 'templates', 'custom-sock-packaging-guide.html'))
+      ? fs.readFileSync(path.join(SRC, 'templates', 'custom-sock-packaging-guide.html'), 'utf8') : null,
     privateLabel: fs.existsSync(path.join(SRC, 'templates', 'private-label.html'))
       ? fs.readFileSync(path.join(SRC, 'templates', 'private-label.html'), 'utf8') : null,
     factoryCapabilities: fs.existsSync(path.join(SRC, 'templates', 'factory-capabilities.html'))
@@ -256,7 +258,10 @@ function build() {
           __canonical: `${SITE_URL}${BASE}/en/guides/${guide.slug}.html`,
           meta: { title: `${guide.title} | Huakui`, description: guide.description }
         });
-        let guideHtml = render(templates.guide, guideContext, partials);
+        const guideTemplate = guide.slug === 'custom-sock-packaging-guide' && templates.packagingGuide
+          ? templates.packagingGuide
+          : templates.guide;
+        let guideHtml = render(guideTemplate, guideContext, partials);
         guideHtml = guideHtml.replace('<html>', '<html lang="en">').replace('<!--HREFLANG-->', '');
         fs.writeFileSync(path.join(guideDir, `${guide.slug}.html`), guideHtml);
       }

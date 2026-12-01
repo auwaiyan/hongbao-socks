@@ -1,5 +1,19 @@
 [
   {
+    "slug": "custom-sock-packaging-guide",
+    "title": "Custom Sock Packaging Guide: Labels, Retail Packs and Cartons",
+    "description": "A practical packaging guide for custom sock buyers: hang tags, belly bands, retail bags, boxes, carton marks and the information to confirm before production.",
+    "intro": "Packaging is part of the product decision, not a final add-on. It affects how a pair is presented, protected, counted and received. Start with the customer journey — corporate distribution, retail shelf, e-commerce fulfilment or export carton delivery — then choose the simplest packaging route that supports it.",
+    "sections": [
+      { "heading": "1. Choose the packaging job before choosing the format", "text": "A corporate giveaway, a retail programme and an e-commerce order do not need the same solution. First decide whether packaging needs to carry branding, protect the pair in transit, support barcode or size information, or simply keep pairs organised. This keeps the packaging decision tied to the way the socks will actually be sold or distributed." },
+      { "heading": "2. Common options: hang tags, bands, bags and boxes", "text": "Hang tags and belly bands can present a pair while keeping the product visible. Retail bags can help protect or organise pairs, while boxes are useful where presentation or gift-ready delivery matters. The best route depends on the sock style, sales channel, required information and the intended price position — not on appearance alone." },
+      { "heading": "3. Prepare the files and information early", "text": "Share the logo or artwork, tag or packaging layout, colour direction, size information, barcode requirements, legal or care wording, and any required retail labels. If you do not have final artwork, send a reference image and identify what is fixed versus still open for recommendation. Early files reduce late changes after sock production has begun." },
+      { "heading": "4. Confirm how each pair and carton will be identified", "text": "Agree how pairs will be matched by size, colour and style; what the inner pack should show; and what outer cartons need to display. Your freight forwarder, warehouse or retailer may require carton marks, quantities, purchase-order references or destination details. Confirm these requirements before goods are ready to pack." },
+      { "heading": "5. Review packaging with the approved sample", "text": "Where packaging is important to the programme, review it alongside the approved sock sample. Check that the label position, logo, size information, colour reference and final presentation all work together. A useful approval records both the product and its packaging, so bulk production has one clear reference." },
+      { "heading": "6. Keep the final packaging specification for reorders", "text": "Save approved artwork, dimensions, materials, label copy, barcode data, carton marks and reference photos with the product specification. This gives a repeat order the same controlled starting point as the first order and makes future colour or quantity changes easier to manage." }
+    ]
+  },
+  {
     "slug": "choose-sock-manufacturer-china",
     "title": "How to Choose a Sock Manufacturer in China",
     "description": "A practical sourcing checklist for brands and buyers evaluating a sock factory in China: capability, sampling, quality control, communication and delivery.",

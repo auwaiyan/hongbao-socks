@@ -650,6 +650,57 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 800px) { .quote-brief-hero-grid, .quote-brief-why-grid { grid-template-columns: 1fr; } .quote-brief-hero figure, .quote-brief-hero img { height: 300px; } .quote-brief-why-grid > p { margin-top: 1rem; } .quote-brief-start-head > p:last-child { margin: 0; } .quote-brief-start-grid, .quote-brief-response > .container > div { grid-template-columns: 1fr; } .quote-brief-start-grid article { min-height: 275px; } }
 @media (max-width: 560px) { .quote-brief-checklist { padding: 3.75rem 0; } .quote-brief-checklist ol { grid-template-columns: 1fr; } .quote-brief-checklist li { min-height: 0; padding: 1.35rem; } .quote-brief-cta .container { flex-direction: column; align-items: flex-start; } }
 
+/* ---------- custom sock packaging guide ---------- */
+.packaging-guide-page { background: #fff; }
+.packaging-hero { padding: clamp(2.5rem, 5vw, 5.2rem) 0 5.5rem; background: #f7f7f4; }
+.packaging-hero-grid { display: grid; grid-template-columns: minmax(0, .98fr) minmax(360px, .92fr); align-items: center; gap: clamp(2.5rem, 7vw, 7.5rem); }
+.packaging-hero .back-link { display: inline-block; margin-bottom: 2.2rem; color: #47728f; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.packaging-hero h1 { max-width: 12ch; margin: .3rem 0 1.25rem; font-size: clamp(3rem, 5.4vw, 5.2rem); line-height: 1.02; letter-spacing: -.055em; }
+.packaging-hero-intro { max-width: 54ch; margin: 0; color: var(--muted); font-size: 1.1rem; line-height: 1.75; }
+.packaging-hero .btn { margin-top: 2rem; }
+.packaging-hero figure { position: relative; margin: 0; overflow: hidden; box-shadow: 18px 20px 0 #dfecef; }
+.packaging-hero figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.packaging-hero figcaption { position: absolute; right: 0; bottom: 0; padding: .72rem 1rem; background: rgba(16, 37, 48, .9); color: #fff; font-size: .72rem; letter-spacing: .03em; }
+.packaging-intro { padding: 6.1rem 0; }
+.packaging-intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 9vw, 10rem); align-items: start; }
+.packaging-intro h2, .packaging-carton h2, .packaging-brief h2, .packaging-cta h2 { margin: .3rem 0 0; font-size: clamp(2.25rem, 4.2vw, 4rem); line-height: 1.07; letter-spacing: -.045em; }
+.packaging-intro-grid > p { max-width: 37rem; margin: 2.85rem 0 0; color: var(--muted); font-size: 1.08rem; line-height: 1.75; }
+.packaging-options { padding: 0 0 6rem; }
+.packaging-option-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.packaging-option-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .88fr); overflow: hidden; background: #f7f7f4; }
+.packaging-option-card img { display: block; width: 100%; height: 100%; min-height: 21rem; object-fit: cover; }
+.packaging-option-card div { display: flex; flex-direction: column; justify-content: center; min-height: 21rem; padding: 2rem; }
+.packaging-option-card p { margin: 0 0 1rem; color: var(--green); font-size: .73rem; font-weight: 800; letter-spacing: .12em; }
+.packaging-option-card h2 { margin: 0 0 .75rem; font-size: 1.55rem; line-height: 1.13; }
+.packaging-option-card span { color: var(--muted); font-size: .96rem; line-height: 1.6; }
+.packaging-carton { padding: 6.4rem 0; background: #15374a; color: #fff; }
+.packaging-carton-grid { display: grid; grid-template-columns: minmax(360px, .95fr) minmax(0, .85fr); align-items: center; gap: clamp(2.5rem, 8vw, 9rem); }
+.packaging-carton figure { margin: 0; background: #caa377; }
+.packaging-carton img { display: block; width: 100%; }
+.packaging-carton .eyebrow { color: #7ac7f7; }
+.packaging-carton h2 { color: #fff; max-width: 12ch; }
+.packaging-carton p:not(.eyebrow) { margin: 1.25rem 0 1.6rem; color: #c9d8e1; line-height: 1.7; }
+.packaging-carton ul { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.packaging-carton li { position: relative; padding-left: 1rem; color: #fff; font-size: .91rem; line-height: 1.4; }
+.packaging-carton li::before { content: ''; position: absolute; left: 0; top: .48rem; width: .38rem; height: .38rem; border-radius: 50%; background: #5fb7e9; }
+.packaging-brief { padding: 6.4rem 0; }
+.packaging-brief-diagram { margin: 2.6rem 0 0; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.packaging-brief-diagram img { display: block; width: 100%; height: auto; }
+.packaging-brief-head { max-width: 54rem; }
+.packaging-brief ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 3rem 0 0; padding: 1px; list-style: none; background: var(--line); border: 1px solid var(--line); }
+.packaging-brief li { min-height: 15.5rem; padding: 1.75rem; background: #fff; }
+.packaging-brief b { color: var(--green); font-size: .78rem; letter-spacing: .1em; }
+.packaging-brief h3 { margin: 2.25rem 0 .65rem; font-size: 1.22rem; line-height: 1.2; }
+.packaging-brief p { margin: 0; color: var(--muted); font-size: .94rem; line-height: 1.62; }
+.packaging-cta { padding: 4.8rem 0; background: #e7f3f8; }
+.packaging-cta .container { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+.packaging-cta h2 { max-width: 20ch; }
+.packaging-cta p:not(.eyebrow) { max-width: 49rem; margin: 1rem 0 0; color: var(--muted); line-height: 1.65; }
+.packaging-cta .btn { flex: 0 0 auto; }
+@media (max-width: 700px) { .packaging-option-grid { grid-template-columns: 1fr; max-width: 680px; } .packaging-option-card img { min-height: 19rem; } .packaging-brief ol { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .packaging-hero-grid, .packaging-intro-grid, .packaging-carton-grid { grid-template-columns: 1fr; } .packaging-hero figure { max-width: 580px; } .packaging-intro-grid > p { margin-top: 0; } .packaging-carton ul { grid-template-columns: 1fr; } .packaging-cta .container { display: block; } .packaging-cta .btn { margin-top: 1.8rem; } }
+@media (max-width: 540px) { .packaging-hero, .packaging-intro, .packaging-carton, .packaging-brief, .packaging-cta { padding: 3.75rem 0; } .packaging-option-card { display: block; } .packaging-option-card img { min-height: 0; aspect-ratio: 1 / 1.02; } .packaging-option-card div { min-height: 0; } .packaging-brief { overflow-x: auto; } .packaging-brief-diagram { min-width: 44rem; } .packaging-brief ol { grid-template-columns: 1fr; } .packaging-brief li { min-height: 0; } }
+
 /* ---------- product-line landing pages ---------- */
 .product-line-container { max-width: 1120px; }
 .product-line-page { padding-top: clamp(2.25rem, 4vw, 3.75rem); padding-bottom: 1.8cm; }
