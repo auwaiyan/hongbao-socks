@@ -408,6 +408,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .sourcing-hero { padding: 6.5rem 0 5.6rem; background: linear-gradient(115deg, #f3f8fc 0%, #fff 72%); border-bottom: 1px solid var(--line); }
 .sourcing-hero h1 { font-size: clamp(3rem, 6vw, 5.8rem); line-height: 1.04; letter-spacing: -.055em; max-width: 20ch; margin: 1.65rem 0 2.35rem; }
 .sourcing-lead { max-width: 48rem; color: var(--muted); font-size: 1.22rem; line-height: 1.7; margin: 0; }
+.sourcing-hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; margin-top: 2rem; }
+.sourcing-hero-actions .text-link { margin-top: 0; }
 .sourcing-categories { background: #f5f9fc; padding: 6.4rem 0; }
 .sourcing-section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; margin-bottom: 2.75rem; }
 .sourcing-section-head .eyebrow, .sourcing-programmes .eyebrow { margin-bottom: 1.7rem; }
@@ -443,8 +445,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .sourcing-cta .container { display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; }
 .sourcing-cta h2 { color: #fff; font-size: clamp(2rem, 3.5vw, 3rem); margin: 0 0 .7rem; }
 .sourcing-cta p { margin: 0; max-width: 40rem; color: #c7d5dd; line-height: 1.65; }
+.sourcing-cta-actions, .quote-brief-cta-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; }
+.text-link-light { margin-top: 0; color: #fff; font-weight: 800; }
+.text-link-light:hover { color: #a9daf5; }
 @media (max-width: 920px) { .sourcing-category-grid { grid-template-columns: repeat(2, 1fr); } .sourcing-programme-grid { grid-template-columns: repeat(2, 1fr); } .sourcing-section-head { gap: 2rem; } }
-@media (max-width: 680px) { .sourcing-hero, .sourcing-categories, .sourcing-topic, .sourcing-programmes, .sourcing-cta { padding: 4rem 0; } .sourcing-section-head, .sourcing-category-grid, .sourcing-guide-grid, .sourcing-programme-grid { grid-template-columns: 1fr; } .sourcing-section-head > p { margin-top: 0; } .sourcing-category-grid article { min-height: 0; } .sourcing-cta .container { display: block; } .sourcing-cta .btn { margin-top: 1.7rem; } }
+@media (max-width: 680px) { .sourcing-hero, .sourcing-categories, .sourcing-topic, .sourcing-programmes, .sourcing-cta { padding: 4rem 0; } .sourcing-section-head, .sourcing-category-grid, .sourcing-guide-grid, .sourcing-programme-grid { grid-template-columns: 1fr; } .sourcing-section-head > p { margin-top: 0; } .sourcing-category-grid article { min-height: 0; } .sourcing-cta .container { display: block; } .sourcing-cta-actions { margin-top: 1.7rem; } }
 
 
 /* ---------- product SEO pages ---------- */
@@ -600,7 +605,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .quote-brief-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(330px, .8fr); gap: clamp(2.5rem, 7vw, 7rem); align-items: center; }
 .quote-brief-hero h1 { max-width: 10ch; margin: .2rem 0 1rem; font-size: clamp(3rem, 5.5vw, 5.15rem); line-height: 1.02; letter-spacing: -.055em; }
 .quote-brief-intro { max-width: 57ch; margin: 0; color: var(--muted); font-size: 1.11rem; line-height: 1.72; }
-.quote-brief-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.15rem; margin-top: 2rem; }
+.quote-brief-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .85rem; margin-top: 2rem; }
+.quote-brief-actions .btn { width: max-content; min-width: 0; margin: 0; padding-right: 2cm; padding-left: 2cm; }
+.quote-brief-actions .text-link { position: relative; margin-left: 2cm; }
+.quote-brief-actions .text-link span { position: absolute; right: calc(100% + .55rem); }
 .quote-brief-actions .text-link { margin-top: 0; }
 .quote-brief-hero figure { position: relative; height: 410px; margin: 0; overflow: hidden; background: var(--green-50); }
 .quote-brief-hero img { width: 100%; height: 410px; object-fit: cover; object-position: center; display: block; }
@@ -646,8 +654,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .quote-brief-cta p { max-width: 60ch; margin: 0; color: #d7e9f5; line-height: 1.65; }
 .quote-brief-cta .btn { flex: 0 0 auto; background: #fff; color: var(--forest); box-shadow: none; }
 .quote-brief-cta .btn:hover { color: #fff; background: var(--green); }
+.quote-brief-cta-actions .text-link-light { color: #d7e9f5; }
 @media (max-width: 980px) { .quote-brief-start-grid { gap: 1rem; } .quote-brief-start-grid article:not(:last-child)::after { display: none; } }
 @media (max-width: 800px) { .quote-brief-hero-grid, .quote-brief-why-grid { grid-template-columns: 1fr; } .quote-brief-hero figure, .quote-brief-hero img { height: 300px; } .quote-brief-why-grid > p { margin-top: 1rem; } .quote-brief-start-head > p:last-child { margin: 0; } .quote-brief-start-grid, .quote-brief-response > .container > div { grid-template-columns: 1fr; } .quote-brief-start-grid article { min-height: 275px; } }
+@media (max-width: 560px) { .quote-brief-actions .btn { max-width: 100%; } .quote-brief-actions .text-link { margin-left: 2cm; } }
 @media (max-width: 560px) { .quote-brief-checklist { padding: 3.75rem 0; } .quote-brief-checklist ol { grid-template-columns: 1fr; } .quote-brief-checklist li { min-height: 0; padding: 1.35rem; } .quote-brief-cta .container { flex-direction: column; align-items: flex-start; } }
 
 /* ---------- custom sock packaging guide ---------- */
@@ -692,13 +702,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .packaging-brief b { color: var(--green); font-size: .78rem; letter-spacing: .1em; }
 .packaging-brief h3 { margin: 2.25rem 0 .65rem; font-size: 1.22rem; line-height: 1.2; }
 .packaging-brief p { margin: 0; color: var(--muted); font-size: .94rem; line-height: 1.62; }
-.packaging-cta { padding: 4.8rem 0; background: #e7f3f8; }
-.packaging-cta .container { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+.packaging-cta { padding: 5.5rem 0; background: #e7f3f8; }
+.packaging-cta .container { display: block; }
+.packaging-cta-head { display: block; }
 .packaging-cta h2 { max-width: 20ch; }
-.packaging-cta p:not(.eyebrow) { max-width: 49rem; margin: 1rem 0 0; color: var(--muted); line-height: 1.65; }
-.packaging-cta .btn { flex: 0 0 auto; }
+.packaging-cta p:not(.eyebrow) { max-width: 42rem; margin: 1.25rem 0 0; color: var(--muted); line-height: 1.65; }
+.packaging-paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 2.7rem; padding: 1px; background: rgba(31, 89, 120, .19); }
+.packaging-paths a { display: flex; flex-direction: column; min-height: 16rem; padding: 1.75rem; color: var(--ink); background: #fff; text-decoration: none; transition: background .2s ease, transform .2s ease; }
+.packaging-paths a:hover { background: #f6fbfe; transform: translateY(-3px); }
+.packaging-paths span { color: var(--green); font-size: .78rem; font-weight: 800; letter-spacing: .1em; }
+.packaging-paths strong { max-width: 17ch; margin-top: 2rem; font-size: 1.3rem; line-height: 1.2; }
+.packaging-paths em { margin-top: auto; color: var(--forest); font-size: .88rem; font-style: normal; font-weight: 800; }
 @media (max-width: 700px) { .packaging-option-grid { grid-template-columns: 1fr; max-width: 680px; } .packaging-option-card img { min-height: 19rem; } .packaging-brief ol { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 760px) { .packaging-hero-grid, .packaging-intro-grid, .packaging-carton-grid { grid-template-columns: 1fr; } .packaging-hero figure { max-width: 580px; } .packaging-intro-grid > p { margin-top: 0; } .packaging-carton ul { grid-template-columns: 1fr; } .packaging-cta .container { display: block; } .packaging-cta .btn { margin-top: 1.8rem; } }
+@media (max-width: 760px) { .packaging-hero-grid, .packaging-intro-grid, .packaging-carton-grid, .packaging-cta-head { grid-template-columns: 1fr; } .packaging-hero figure { max-width: 580px; } .packaging-intro-grid > p { margin-top: 0; } .packaging-carton ul { grid-template-columns: 1fr; } .packaging-paths { grid-template-columns: 1fr; } .packaging-paths a { min-height: 12rem; } }
 @media (max-width: 540px) { .packaging-hero, .packaging-intro, .packaging-carton, .packaging-brief, .packaging-cta { padding: 3.75rem 0; } .packaging-option-card { display: block; } .packaging-option-card img { min-height: 0; aspect-ratio: 1 / 1.02; } .packaging-option-card div { min-height: 0; } .packaging-brief { overflow-x: auto; } .packaging-brief-diagram { min-width: 44rem; } .packaging-brief ol { grid-template-columns: 1fr; } .packaging-brief li { min-height: 0; } }
 
 /* ---------- product-line landing pages ---------- */

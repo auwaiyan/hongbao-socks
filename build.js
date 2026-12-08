@@ -334,7 +334,7 @@ function build() {
       const quoteBriefContext = Object.assign({}, content, {
         quoteBrief: QUOTE_BRIEF,
         __canonical: `${SITE_URL}${BASE}/en/custom-sock-quote-brief.html`,
-        meta: { title: 'Custom Sock Quote Brief: What to Send | Huakui', description: QUOTE_BRIEF.description }
+        meta: { title: 'Custom Sock Quote Brief for Buyers | Huakui', description: QUOTE_BRIEF.description }
       });
       let quoteBriefHtml = render(templates.quoteBrief, quoteBriefContext, partials);
       quoteBriefHtml = quoteBriefHtml.replace('<html>', '<html lang="en">').replace('<!--HREFLANG-->', '');
