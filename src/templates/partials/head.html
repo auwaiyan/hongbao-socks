@@ -3,6 +3,21 @@
 <meta name="google-site-verification" content="oB5Im8Ll5tCS81iotgGkVRwA-HLLcIAEfoBpJWr-TIc">
 <title>{{meta.title}}</title>
 <meta name="description" content="{{meta.description}}">
+<script>
+  if (location.hostname === 'www.huakuisocks.com') {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-HNWJ2L04LH', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    var analyticsTag = document.createElement('script');
+    analyticsTag.async = true;
+    analyticsTag.src = 'https://www.googletagmanager.com/gtag/js?id=G-HNWJ2L04LH';
+    document.head.appendChild(analyticsTag);
+  }
+</script>
 <link rel="canonical" href="{{__canonical}}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{meta.title}}">

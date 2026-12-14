@@ -151,6 +151,7 @@
         })
         .then(function (j) {
           if (j && (j.success === 'true' || j.success === true)) {
+            if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead');
             form.reset();
             status.hidden = true;
             if (success) { success.hidden = false; success.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
