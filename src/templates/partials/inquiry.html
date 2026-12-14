@@ -37,6 +37,7 @@
       </label>
       <button type="submit" class="btn btn-primary btn-lg btn-block">{{inquiry.fields.submit}}</button>
       <p class="form-note">{{inquiry.fields.privacy}}</p>
+      <p class="form-note" data-submit-status hidden><span role="status"></span> <a href="mailto:{{footer.email}}">{{footer.email}}</a></p>
       <p class="form-success" data-success hidden>{{inquiry.fields.success}}</p>
     </form>
   </div>
