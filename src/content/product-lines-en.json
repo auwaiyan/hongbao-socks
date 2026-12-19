@@ -38,6 +38,7 @@
     "galleryDir": "product-line-2-web",
     "galleryCount": 38,
     "galleryLabel": "Jacquard, novelty and lifestyle sock example",
+    "actualSamples": true,
     "highlights": [
       {
         "heading": "Pattern & knit planning",
