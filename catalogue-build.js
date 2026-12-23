@@ -39,7 +39,7 @@ module.exports = function buildCatalogue(out, site, base, locales) {
     if(count) h=h.replace('</main>',`<section class="band product-line-terms"><div class="container">${terms('h2')}</div></section>\n</main>`);
     const hasForm=h.includes('data-form="inquiry"');
     if(hasForm) {
-      h=h.replace(`src="${base}/assets/js/main.js"`, `src="${base}/assets/js/main.js?v=yyj-20260907"`);
+      h=h.replace(`src="${base}/assets/js/main.js"`, `src="${base}/assets/js/main.js?v=inquiry-events-1"`);
       const options=registry.map(item=>`<option value="${item.code}" data-line="${item.line}" data-image="${esc(site+base+'/assets/images/'+item.image)}">${item.code}</option>`).join('');
       const fields=`<label class="form-full">${esc(labels.reference)}<select name="Style reference"><option value="">${esc(labels.noReference)}</option>${options}</select></label><div class="form-full style-preview" data-style-preview hidden><img data-style-image alt="" width="72" height="90"><div><span>${esc(labels.selected)}</span><strong data-style-code></strong></div></div><input type="hidden" name="Reference image" value=""><div class="form-row style-order-fields"><label>${esc(labels.quantity)}<input type="number" name="Estimated quantity (pairs)" min="1" step="1" inputmode="numeric" placeholder="${esc(labels.optional)}"></label><label>${esc(labels.delivery)}<input type="date" name="Requested delivery date"></label></div>`;
       h=h.replace('<label class="form-full">',fields+'<label class="form-full">');
