@@ -101,9 +101,33 @@
     reveals.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  /* ---- product and inquiry analytics ---- */
+  function trackEvent(name, parameters) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, parameters);
+  }
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href]');
+    if (!link) return;
+
+    var productCard = link.closest('.products-showcase-en [data-category]');
+    if (productCard) {
+      trackEvent('home_product_click', { product_category: productCard.dataset.category });
+    }
+    if (link.host === location.host && link.hash === '#inquiry') {
+      trackEvent('inquiry_cta_click');
+    }
+  });
+
   /* ---- inquiry form (FormSubmit AJAX) ---- */
   var form = document.querySelector('[data-form="inquiry"]');
   if (form) {
+    var inquiryStarted = false;
+    form.addEventListener('input', function (event) {
+      if (inquiryStarted || !event.target.matches('input:not([type="hidden"]):not(.honey), select, textarea')) return;
+      inquiryStarted = true;
+      trackEvent('inquiry_form_start');
+    });
     var success = form.querySelector('[data-success]');
     var btn = form.querySelector('button[type="submit"]');
     var status = form.querySelector('[data-submit-status]');
@@ -151,8 +175,9 @@
         })
         .then(function (j) {
           if (j && (j.success === 'true' || j.success === true)) {
-            if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead');
+            trackEvent('generate_lead');
             form.reset();
+            inquiryStarted = false;
             status.hidden = true;
             if (success) { success.hidden = false; success.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
           } else {

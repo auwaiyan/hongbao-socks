@@ -7,13 +7,14 @@
 {{> header}}
 <main>
 {{> hero}}
+{{#if earlyProducts}}{{> products-preview}}{{/if}}
 {{> certifications}}
 {{> capabilities}}
 {{> partners}}
 {{> factory}}
 {{> process}}
 {{> quality}}
-{{> products-preview}}
+{{#if lateProducts}}{{> products-preview}}{{/if}}
 {{> sustainability}}
 {{> why-us}}
 {{> inquiry}}

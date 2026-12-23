@@ -206,6 +206,8 @@ function build() {
     content.__base = BASE;
     content.__siteUrl = SITE_URL;
     content.sourcingGuide = locale === 'en';
+    content.earlyProducts = locale === 'en';
+    content.lateProducts = locale !== 'en';
     // Keep every language on the same four current product lines.
     if (content.products && Array.isArray(content.products.categories)) {
       const translated = PRODUCT_LINES_I18N[locale];
@@ -216,7 +218,12 @@ function build() {
       content.products = Object.assign({}, content.products, translated ? translated.products : {}, {
         categories: currentLines.map((line, index) => ({
           key: ['corporate', 'lifestyle', 'sport'][index], name: line.cardName || ['Corporate & Promotional Socks', 'Jacquard & Lifestyle Socks', 'Team, Sport & Everyday Socks'][index],
-          image: line.image, link: `/${locale}/products/${line.slug}.html`
+          image: line.image, link: `/${locale}/products/${line.slug}.html`,
+          homeDescription: locale === 'en' ? [
+            'For corporate gifts, branded merchandise and events.',
+            'For retail collections with custom patterns and everyday styles.',
+            'For clubs, teams and brands developing sport or everyday socks.'
+          ][index] : ''
         })).concat([{ key: 'private-label', name: privateLabel.name, image: privateLabel.image, link: privateLabel.link }])
       });
     }

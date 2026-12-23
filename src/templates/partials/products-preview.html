@@ -1,5 +1,5 @@
 <section class="band products-preview" id="products">
-  <div class="container products-showcase">
+  <div class="container products-showcase products-showcase-{{__locale}}">
     <header class="products-showcase-intro reveal">
       <p class="eyebrow">{{products.eyebrow}}</p>
       <h2>{{products.title}}</h2>
@@ -13,6 +13,7 @@
           <span class="product-thumb"><img src="{{__base}}/assets/images/{{image}}" alt="{{name}} — Huakui OEM sock manufacturing" loading="lazy"></span>
           <div class="product-body">
             <h3>{{name}}</h3>
+            {{#if homeDescription}}<p class="product-use">{{homeDescription}}</p>{{/if}}
             <span class="product-view">{{products.inquire}} →</span>
           </div>
         </a>
